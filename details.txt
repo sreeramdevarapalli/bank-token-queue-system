@@ -1,0 +1,7 @@
+==== Queue System Log Start ====
+Token 1 generated and added to queue.
+Token 2 generated and added to queue.
+Served customer with Token: 1
+Token 3 generated and added to queue.
+Served customer with Token: 2
+==== Queue System Closed ====
